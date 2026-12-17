@@ -19,6 +19,13 @@ int tamanho_lista(Lista* li){
 		return li->qtd;
 }
 
+int lista_cheia(Lista* li){
+	if(li == NULL)
+		return -1;
+	else
+		return (li->qtd == MAX);
+}
+
 void libera_lista(Lista *li) {
     free(li);
 }
