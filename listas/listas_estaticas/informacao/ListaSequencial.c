@@ -26,6 +26,13 @@ int lista_cheia(Lista* li){
 		return (li->qtd == MAX);
 }
 
+int lista_vazia(Lista* li){
+	if(li == NULL)
+		return -1;
+	else
+		return (li->qtd == 0);
+}
+
 void libera_lista(Lista *li) {
     free(li);
 }
