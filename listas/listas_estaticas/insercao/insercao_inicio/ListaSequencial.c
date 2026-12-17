@@ -26,7 +26,7 @@ int insere_lista_inicio(Lista* li, struct aluno al){
 		return 0;
 	int i;
 	for(i=li->qtd-1; i>=0; i--)
-	li->dados[i+1] = li->dados[i];
+		li->dados[i+1] = li->dados[i];
 	li->dados[0] = al;
 	li->qtd++;
 	return 1;
