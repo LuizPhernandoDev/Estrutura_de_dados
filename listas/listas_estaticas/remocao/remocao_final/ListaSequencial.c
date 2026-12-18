@@ -12,10 +12,10 @@ Lista *cria_lista() {
     return li;
 }
 
-int remove_lista_final(Lista* li, struct aluno al) {
+int remove_lista_final(Lista* li) {
     if (li == NULL)
         return 0;
-    if (li->qtd==0)
+    if (li->qtd == 0)
         return 0;
     li->qtd--;
     return 1;

@@ -3,7 +3,6 @@
 #include "ListaSequencial.h"
 
 int main() {
-	struct aluno dados_aluno = {12345, "João", 7.0, 8.5, 7.8};
     Lista *li;
 
     li = cria_lista();
