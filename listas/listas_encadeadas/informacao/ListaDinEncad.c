@@ -25,6 +25,10 @@ int tamanho_lista(Lista *li){
 	return cont;
 }
 
+int lista_cheia(Lista *li){
+	return 0;   //em listas dinâmicas não faz muito sentido verificar se a lista esta cheia, ela so encherará se acabar a memoria da máquina 
+}
+
 void libera_lista(Lista *li) {
 	if(li != NULL){
 		Elem* no;

@@ -15,6 +15,11 @@ int main() {
     
     int x = tamanho_lista(li);
     
+    int y = lista_cheia(li);
+    if(lista_cheia){
+    	//bloco de comandos a ser executado
+	}
+    
     libera_lista(li);
     return 0;
 }

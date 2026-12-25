@@ -12,4 +12,6 @@ Lista *cria_lista();
 
 int tamanho_lista(Lista *li);
 
+int lista_cheia(Lista *li);
+
 void libera_lista(Lista *li);
