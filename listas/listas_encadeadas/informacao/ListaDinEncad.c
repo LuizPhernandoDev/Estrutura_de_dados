@@ -14,19 +14,27 @@ Lista *cria_lista() {
 }
 
 int tamanho_lista(Lista *li){
-	if (li != NULL)
-		return 0;
-	int cont=0;
-	Elem *no = *li;
-	while(no != NULL){
-		no = no->prox;
-		cont++;
-	}
-	return cont;
+    if (li == NULL)
+        return 0;
+    int cont = 0;
+    Elem *no = *li;
+    while (no != NULL){
+        no = no->prox;
+        cont++;
+    }
+    return cont;
 }
 
 int lista_cheia(Lista *li){
 	return 0;   //em listas dinâmicas não faz muito sentido verificar se a lista esta cheia, ela so encherará se acabar a memoria da máquina 
+}
+
+int lista_vazia(Lista *li){
+	if(li == NULL)
+		return 1;
+	if(*li == NULL)
+		return 1;
+	return 0;
 }
 
 void libera_lista(Lista *li) {

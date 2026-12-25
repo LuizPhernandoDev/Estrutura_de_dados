@@ -3,8 +3,6 @@
 #include "ListaDinEncad.h"
 
 int main() {
-	struct aluno dados_aluno;
-	int matricula = 5;
     Lista *li;
 
     li = cria_lista();

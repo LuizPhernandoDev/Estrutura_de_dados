@@ -1,5 +1,4 @@
 #include <stdlib.h>
-#define MAX 100
 
 struct aluno {
     int matricula;

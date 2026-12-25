@@ -3,8 +3,6 @@
 #include "ListaDinEncad.h"
 
 int main() {
-	struct aluno dados_aluno;
-	int matricula = 5;
     Lista *li;
 
     li = cria_lista();
@@ -16,7 +14,12 @@ int main() {
     int x = tamanho_lista(li);
     
     int y = lista_cheia(li);
-    if(lista_cheia){
+    if(lista_cheia(li)){
+    	//bloco de comandos a ser executado
+	}
+	
+	int z = lista_vazia(li);
+    if(lista_vazia(li)){
     	//bloco de comandos a ser executado
 	}
     
