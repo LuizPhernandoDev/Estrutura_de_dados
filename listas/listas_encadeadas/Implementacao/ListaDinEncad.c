@@ -1,4 +1,4 @@
-#include "Listas_dinamicas.h"
+#include "ListaDinEncad.h"
 
 struct elemento {
     struct aluno dados;

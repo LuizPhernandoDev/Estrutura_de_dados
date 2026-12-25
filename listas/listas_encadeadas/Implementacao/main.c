@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
-#include "Listas_dinamicas.h"
+#include "ListaDinEncad.h"
 
 int main() {
 	struct aluno dados_aluno;
